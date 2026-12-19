@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
   <link rel="stylesheet" href="assets/css/main.css?v=20261206">
+  <link rel="stylesheet" href="assets/css/research.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -76,13 +77,12 @@
           <h2>Research interests</h2>
           <p class="section-intro">
             I am interested in the intersection of machine learning and systems. Broadly, I aim to
-            improve the efficiency, deployability, and scalability of machine learning through both
-            model-level and systems-level methods. My research focuses on:
+            improve the efficiency, deployability, and scalability of machine learning. Recently, my research focuses on:
           </p>
           <ul class="compact-list">
-            <li>Latent reasoning and looped Transformers</li>
-            <li>Inference optimization for frontier models</li>
-            <li>Self-improving agent for machine learning system</li>
+            <li>Looped Transformer</li>
+            <li>Inference Optimization for Frontier Models</li>
+            <li>Recursive Self-Improvement (RSI)</li>
           </ul>
           <p>I am also interested in applying these methods and insights across the spectrum from edge devices to large-scale AI systems.</p>
 
@@ -94,6 +94,52 @@
               <li><time datetime="2026-11-20">[Nov 2026]</time><span>Invited <a href="https://www.youtube.com/watch?v=ndLtTVYMqvE">Talk</a> on <a href="https://arxiv.org/abs/2609.29812">FlashLoop</a> at NVIDIA.</span></li>
               <li><time datetime="2026-09">[Sep 2026]</time><span><a href="https://arxiv.org/abs/2606.04980">AlphaQ</a> was accepted to NeurIPS 2026.</span></li>
               <li><time datetime="2026-08">[Aug 2026]</time><span>Started my PhD at the ELLIS Institute Tübingen and the Max Planck Institute for Intelligent Systems.</span></li>
+            </ul>
+          </section>
+
+          <section class="research" id="research" aria-labelledby="research-title">
+            <h2 id="research-title">Work overview</h2>
+            <strong id="research-root">Efficient Machine Learning</strong>
+            <ul id="areas" aria-labelledby="research-root">
+              <li><strong>Efficient foundation models</strong>
+                <ul>
+                  <li><span>Looped Transformers</span>
+                    <ul>
+                      <li><span>Lazy updates</span><a href="https://arxiv.org/abs/2609.29812">FlashLoop <small>(ICLR 2027)</small></a></li>
+                      <li><span>Speculative decoding</span><a href="https://arxiv.org/abs/2612.03418">LoopD</a></li>
+                    </ul>
+                  </li>
+                  <li><span>Multimodal models</span>
+                    <ul>
+                      <li><span>KV cache compression</span><a href="https://arxiv.org/abs/2609.32831">UniCache <small>(ICLR 2027)</small></a></li>
+                      <li><span>Quantization</span><b>UniQuant <small>(AAAI 2027)</small></b></li>
+                    </ul>
+                  </li>
+                  <li><span>Mixture of experts</span>
+                    <ul>
+                      <li><span>Quantization</span><a href="https://arxiv.org/abs/2606.04980">AlphaQ <small>(NeurIPS 2026)</small></a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><strong>Efficient ML systems</strong>
+                <ul class="systems">
+                  <li><span>On-device generative AI<br><small>@ Qualcomm</small></span>
+                    <ul>
+                      <li><a href="https://aihub.qualcomm.com/models/qwen2_5_vl_7b_instruct" title="Qualcomm AI Hub: Qwen2.5-VL-7B-Instruct">LLM and MLLM optimization</a></li>
+                      <li><a href="https://aihub.qualcomm.com/apps/stable_diffusion_windows_py" title="Qualcomm AI Hub: Stable Diffusion on Windows">Diffusion model optimization</a></li>
+                    </ul>
+                  </li>
+                  <li><span>Autonomous driving<br><small>@ DJI</small></span>
+                    <ul>
+                      <li><a href="https://zhuanlan.zhihu.com/p/2067505014181041883" hreflang="zh" title="BEV and occupancy deployment on Zhihu (Chinese)">On-device BEV and occupancy deployment</a></li>
+                      <li><a href="https://uav9.com/post/4016.html" hreflang="zh" title="DJI Automotive: deployment tooling and heterogeneous scheduling (Chinese reprint)">Automated deployment framework</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li><strong>Efficient human&#8209;AI alignment</strong><a href="https://ellis-x.github.io/post-tracevista.html">TraceVista</a></li>
+              <li><strong>Efficient self&#8209;evolving agents</strong><a href="https://ellis-x.github.io/">ELLIS-X</a></li>
             </ul>
           </section>
 
